@@ -1,0 +1,40 @@
+# Rob the Bots
+
+> 60 free, MIT-licensed mascots (22 robots, 12 robot animals, 3 special bots, 11 robot people and 12 squishy toys) with a browser-based customizer at https://robots.dosa.dev/ and a TypeScript package that maps each name to the same robot or animal every time. Tiger, Parrot, special bots, people and toys are excluded from name selection.
+
+## What it does
+
+- Customizer: change a mascot's body colour, eye style or a face icon and eye colour, toggle details (screws, speaker, light strip, shadow, eye glow), add a backdrop and padding, and add motion (blink, bob, look around).
+- Downloads: SVG, PNG, WebP, GIF and ICO, at 16 to 2048 px. One file downloads directly; several formats or sizes download as a zip. Motion is saved in SVG and GIF.
+- Privacy and cost: free, no account, and files are generated in the browser. Nothing is uploaded.
+- Licence: MIT. Commercial use is allowed.
+
+## Mascots
+
+- Robots: Bell, Dome, Leaf, Star, Drop, Hex, Shield, Bloom, Capsule, Telly, Cog, Cloud, Arc, Crate, Cam, Bean, Comet, Arch, Block, Reel, Pebble, Kettle
+- Animals: Cat, Dog, Rabbit, Hamster, Fox, Bear, Owl, Panda, Lion, Peacock, Tiger, Parrot
+- Special bots: Prism, Nova, Echo
+- People: Man, Woman, Girl, Boy, Baby, Grandpa, Grandma, Uncle, Aunt, Sister, Brother
+- Squishy toys: Mochi, Pudding, Sprout, Jelly, Toast and Berry, each available as a jelly bot (JELLY_BOTS) and a stitched plush (PLUSH).
+
+## Use in code
+
+```sh
+npm install github:QAInsights/robo-mascots
+```
+
+```ts
+import { PEOPLE, SPECIALS, robotFor, robotSvg } from 'robo-mascots';
+
+robotFor('Ada').name;            // the same mascot for 'Ada' every time
+robotSvg('Ada', { size: 64 });   // SVG markup for that mascot
+robotSvg(PEOPLE.find((p) => p.name === 'Grandma')!);
+robotSvg(SPECIALS.find((r) => r.name === 'Prism')!);
+```
+
+## Links
+
+- [Customizer](https://robots.dosa.dev/): pick, customize and download mascots
+- [Source and README](https://github.com/QAInsights/robo-mascots): package API, mascot list and colours
+- [SVG files](https://github.com/QAInsights/robo-mascots/tree/main/svg): one file per mascot
+- [Licence](https://github.com/QAInsights/robo-mascots/blob/main/LICENSE): MIT

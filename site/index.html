@@ -1,0 +1,346 @@
+<!-- 📡 Signals → https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark">
+    <meta name="theme-color" content="#111214">
+    <title>Rob the Bots: free robot mascots in SVG, PNG, WebP, GIF and ICO</title>
+    <meta name="description" content="60 free mascots: 22 robots, 12 robot animals, 3 special bots, 11 robot people and 12 squishy toys. Change the colour, eyes or face icon and motion, then download as SVG, PNG, WebP, GIF or ICO.">
+    <link rel="canonical" href="https://robots.dosa.dev/">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    <link rel="manifest" href="/manifest.webmanifest">
+
+    <meta property="og:site_name" content="Rob the Bots">
+    <meta property="og:title" content="Rob the Bots: 60 free mascots">
+    <meta property="og:description" content="Pick a bot. Make it yours. Get away with it for free. Customise and download as SVG, PNG, WebP, GIF or ICO.">
+    <meta property="og:url" content="https://robots.dosa.dev/">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://robots.dosa.dev/og.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Rob the Bots: Pick a bot. Make it yours. Get away with it for free. Seven examples from the collection of 60 mascots.">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://robots.dosa.dev/#website","url":"https://robots.dosa.dev/","name":"Rob the Bots","description":"60 free mascots: 22 robots, 12 robot animals, 3 special bots, 11 robot people and 12 squishy toys. Change the colour, eyes or face icon and motion, then download as SVG, PNG, WebP, GIF or ICO.","inLanguage":"en"},{"@type":"WebApplication","@id":"https://robots.dosa.dev/#app","name":"Rob the Bots","url":"https://robots.dosa.dev/","description":"60 free mascots: 22 robots, 12 robot animals, 3 special bots, 11 robot people and 12 squishy toys. Change the colour, eyes or face icon and motion, then download as SVG, PNG, WebP, GIF or ICO.","applicationCategory":"DesignApplication","operatingSystem":"Any","browserRequirements":"Requires JavaScript","isAccessibleForFree":true,"license":"https://github.com/QAInsights/robo-mascots/blob/main/LICENSE","image":"https://robots.dosa.dev/og.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["60 mascots: robots, robot animals, special bots, robot people and squishy toys","Custom body and eye colours","Nine eye styles","Blink, bob and look-around animation","SVG, PNG, WebP, GIF and ICO downloads","Sizes from 16 to 2048 pixels","Zip download of several formats and sizes","Apple Watch face PNG kits for Photos watch faces","Experimental Apple Watch motion video kits for Live Photo conversion","Deterministic mascot for any name"],"author":{"@type":"Organization","name":"QAInsights","url":"https://github.com/QAInsights"},"sameAs":"https://github.com/QAInsights/robo-mascots"},{"@type":"FAQPage","@id":"https://robots.dosa.dev/#faq","mainEntity":[{"@type":"Question","name":"Are the mascots free for commercial use?","acceptedAnswer":{"@type":"Answer","text":"Yes. All 60 mascots are MIT licensed, so you can use them in personal and commercial projects. No account is needed."}},{"@type":"Question","name":"Which formats and sizes can I download?","acceptedAnswer":{"@type":"Answer","text":"SVG, PNG, WebP, GIF and ICO. Raster files can be any size from 16 to 2048 pixels, and several formats or sizes download together as a zip."}},{"@type":"Question","name":"Can I use a mascot as an Apple Watch face?","acceptedAnswer":{"@type":"Answer","text":"Yes. Choose Apple Watch images below the download button to receive portrait PNGs matched to Apple Watch screen sizes. On your iPhone, open a PNG in Photos, tap Share, then Create Watch Face. Apple Watch motion creates experimental portrait videos that must first be converted to Live Photos."}},{"@type":"Question","name":"Can the mascots be animated?","acceptedAnswer":{"@type":"Answer","text":"Yes. Turn on Blink, Bob or Look around and set the loop length. Motion is saved in the SVG and GIF downloads; PNG, WebP and ICO are still images."}},{"@type":"Question","name":"How does a name pick a robot?","acceptedAnswer":{"@type":"Answer","text":"The name is hashed and mapped to one of the 32 robots and robot animals, so the same name always returns the same robot. Tiger, Parrot, special bots, people and squishy toys are available in the gallery and Random."}},{"@type":"Question","name":"Are my files uploaded anywhere?","acceptedAnswer":{"@type":"Answer","text":"No. Every file is generated in your browser and nothing is sent to a server."}},{"@type":"Question","name":"How do I use the mascots in code?","acceptedAnswer":{"@type":"Answer","text":"Install the package with npm install github:QAInsights/robo-mascots, then call robotSvg(name, { size }) to get SVG markup for the mascot that belongs to that name."}}]}]}</script>
+</head>
+<body>
+    <header class="site">
+        <a class="brand" href="./">
+            <svg width="32" height="24" viewBox="0 0 32 24" aria-hidden="true">
+                <rect y="2" width="32" height="20" rx="10" fill="#58dfcc"/>
+                <path d="M10 9v6m9-6 4 3-4 3" stroke="#111214" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+            </svg>
+            Rob the Bots
+        </a>
+        <nav aria-label="Site">
+            <a href="#code">Use in code</a>
+            <a href="#faq">Questions</a>
+            <a href="https://github.com/QAInsights/robo-mascots">GitHub</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="top">
+            <div>
+                <h1>Pick a bot. Make it yours.<br>Get away with it for free.</h1>
+                <p>Customise any of <span id="count">60</span> mascots and download as SVG, PNG, WebP, GIF or ICO.</p>
+                <a id="bots-cta" class="bots-cta" href="#studio" hidden>
+                    <span class="bots-cta-dot" aria-hidden="true"></span>
+                    <span><strong id="bots-total">0</strong> <span id="bots-label">bots created</span> by users</span>
+                    <span class="bots-cta-action">Make yours</span>
+                </a>
+            </div>
+            <div class="namebox">
+                <label for="name">Which robot is yours?</label>
+                <input id="name" class="text" type="text" autocomplete="off" spellcheck="false" placeholder="Type a name">
+                <p><output id="name-result" for="name"></output></p>
+            </div>
+        </div>
+
+        <form id="studio" class="cols">
+            <section class="gallery" aria-labelledby="gallery-title">
+                <div class="bar">
+                    <h2 id="gallery-title">Mascots</h2>
+                    <fieldset class="chips" aria-label="Colours for all mascots">
+                        <label class="chip"><input type="radio" name="palette" value="original" checked><span><i style="background:#17AFA6"></i><i style="background:#FF8A1C"></i><i style="background:#8C7BF2"></i>Original</span></label>
+                        <label class="chip"><input type="radio" name="palette" value="soft"><span><i style="background:#8bd7d2"></i><i style="background:#ffc48d"></i><i style="background:#c5bdf8"></i>Soft</span></label>
+                        <label class="chip"><input type="radio" name="palette" value="mono"><span><i style="background:#5a5a5a"></i><i style="background:#9a9a9a"></i><i style="background:#d6d6d6"></i>Mono</span></label>
+                        <label class="chip"><input type="radio" name="palette" value="one"><span>One colour</span></label>
+                        <button type="button" id="randomize" class="chip"><span>Random</span></button>
+                        <input type="color" name="oneColor" value="#17afa6" aria-label="Colour for all mascots" hidden>
+                    </fieldset>
+                </div>
+                <div class="shelf">
+                    <h3>Robots</h3>
+                    <div class="grid" id="robots"></div>
+                    <h3>Animals</h3>
+                    <div class="grid" id="animals"></div>
+                    <h3>Special bots</h3>
+                    <div class="grid" id="special-bots"></div>
+                    <h3>People</h3>
+                    <div class="grid" id="people"></div>
+                    <h3>Squishy toys · Jelly bots</h3>
+                    <div class="grid" id="jelly-bots"></div>
+                    <h3>Squishy toys · Stitched plush</h3>
+                    <div class="grid" id="plush"></div>
+                </div>
+            </section>
+
+            <aside class="editor" aria-labelledby="mascot-name">
+                <div class="preview">
+                    <div id="stage" class="stage"></div>
+                    <div class="actual" aria-hidden="true">
+                        <span id="s64"></span>64
+                        <span id="s32"></span>32
+                        <span id="s16"></span>16
+                    </div>
+                    <button type="button" id="pause" class="link" hidden>Pause</button>
+                </div>
+
+                <div class="preview-tools">
+                    <div class="title">
+                        <span id="mini" aria-hidden="true"></span>
+                        <div class="identity">
+                            <h2 id="mascot-name"></h2>
+                            <span id="mascot-hex"></span>
+                        </div>
+                        <button type="button" id="reset" class="link">Reset</button>
+                    </div>
+                    <div class="quick-actions">
+                        <button type="button" id="quick-share" class="primary" title="Copy an editable link">
+                            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 15 6-6m-4 8-2 2a4.25 4.25 0 0 1-6-6l4-4a4.25 4.25 0 0 1 6 0m0-2 2-2a4.25 4.25 0 0 1 6 6l-4 4a4.25 4.25 0 0 1-6 0"/></svg>
+                            <span>Share</span>
+                        </button>
+                        <button type="button" id="quick-save" class="tool" title="Save to favourites in this browser">
+                            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 4.8a5.45 5.45 0 0 0-7.7 0l-.8.8-.8-.8a5.45 5.45 0 0 0-7.7 7.7l8.5 8.4 8.5-8.4a5.45 5.45 0 0 0 0-7.7Z"/></svg>
+                            <span>Save</span>
+                        </button>
+                        <button type="button" id="actions" class="tool" aria-haspopup="dialog">Actions <kbd>?</kbd></button>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <dialog id="commands" aria-labelledby="commands-title">
+                        <div class="actions">
+                            <h2 id="commands-title">Actions</h2>
+                            <button type="button" id="close-actions" class="tool" autofocus>Close</button>
+                        </div>
+                        <button type="button" id="roll" data-key="R">Random <span id="position"></span></button>
+                        <button type="button" id="previous" data-key="[">Previous random design</button>
+                        <button type="button" id="next" data-key="]">Next random design</button>
+                        <fieldset aria-label="Keep on the next random roll">
+                            <label><input type="checkbox" name="lock" data-key="M" value="mascot">Lock mascot</label>
+                            <label title="Keep body, eye and backdrop colours"><input type="checkbox" name="lock" data-key="C" value="colours">Lock colours</label>
+                            <label title="Keep eyes or face icon"><input type="checkbox" name="lock" data-key="F" value="face">Lock face</label>
+                        </fieldset>
+                        <button type="button" id="save-design" data-key="S"><span id="save-label">Save favourite</span></button>
+                        <button type="button" id="share" data-key="L">Copy editable link</button>
+                        <button type="button" id="favourites" data-key="V" aria-haspopup="dialog"><span id="favourites-label"></span></button>
+                        <button type="button" id="kit" data-key="I">Download website icon kit</button>
+                        <label><input type="checkbox" id="shortcuts" checked>Keyboard shortcuts</label>
+                    </dialog>
+                    <p id="notice" role="status" hidden></p>
+                    <input class="text" id="share-url" aria-label="Copy this editable link" readonly hidden>
+
+                    <div class="rows">
+                        <span id="l-color">Colour</span>
+                        <div class="swatches" role="radiogroup" aria-labelledby="l-color">
+                            <span id="colors" class="swatch-list"></span>
+                            <input type="color" id="color-custom" aria-label="Custom colour">
+                        </div>
+                        <span id="l-eyes">Eyes</span>
+                        <div class="eyes" id="eyes" role="radiogroup" aria-labelledby="l-eyes"></div>
+                        <span id="l-icons">Face icon</span>
+                        <div class="eyes icons" id="icons" role="radiogroup" aria-labelledby="l-icons"></div>
+                    </div>
+
+                    <div id="robot-builder" class="rows" hidden>
+                        <span id="l-view">View</span>
+                        <div class="chips even" style="--cols:2" role="radiogroup" aria-labelledby="l-view">
+                            <label class="chip"><input type="radio" name="robotView" value="original" checked><span>Original</span></label>
+                            <label class="chip"><input type="radio" name="robotView" value="full" aria-controls="robot-parts"><span>Full robot</span></label>
+                        </div>
+                        <div class="rows" id="robot-parts" hidden></div>
+                    </div>
+
+                    <fieldset class="rows">
+                        <legend id="scope">All mascots</legend>
+                        <span id="l-eyecolor">Eye colour</span>
+                        <div class="swatches" role="radiogroup" aria-labelledby="l-eyecolor">
+                            <label class="swatch" id="original-eyes" title="Original eye colours" style="--c:linear-gradient(125deg,#32BFFF 50%,#412739 50%)">
+                                <input type="radio" name="eyeColor" id="eye-default" value="">
+                                <span class="sr">Original eye colours</span>
+                            </label>
+                            <span id="eye-colors" class="swatch-list"></span>
+                            <input type="color" id="eye-custom" aria-label="Custom eye colour">
+                        </div>
+                        <span>Details</span>
+                        <div class="chips">
+                            <label class="chip"><input type="checkbox" name="screws" checked><span>Screws</span></label>
+                            <label class="chip"><input type="checkbox" name="dots" checked><span>Speaker</span></label>
+                            <label class="chip"><input type="checkbox" name="light" checked><span>Light strip</span></label>
+                            <label class="chip"><input type="checkbox" name="shadow" checked><span>Shadow</span></label>
+                            <label class="chip"><input type="checkbox" name="glow" checked><span>Eye glow</span></label>
+                        </div>
+                        <span>Motion</span>
+                        <div class="chips">
+                            <label class="chip"><input type="checkbox" name="blink" checked><span>Blink</span></label>
+                            <label class="chip"><input type="checkbox" name="bob" checked><span>Bob</span></label>
+                            <label class="chip"><input type="checkbox" name="look" checked><span>Look around</span></label>
+                        </div>
+                        <label for="speed" data-when="motion">Loop</label>
+                        <div class="range" data-when="motion"><input id="speed" type="range" name="speed" min="1.2" max="4" step="0.2" value="2.4"><output id="speed-out" for="speed"></output></div>
+                        <span>Backdrop</span>
+                        <div class="chips">
+                            <label class="chip"><input type="radio" name="backdrop" value="none" checked><span>None</span></label>
+                            <label class="chip"><input type="radio" name="backdrop" value="#16171A"><span>Dark</span></label>
+                            <label class="chip"><input type="radio" name="backdrop" value="#F4F5F6"><span>Light</span></label>
+                            <label class="chip"><input type="radio" name="backdrop" value="custom"><span>Custom</span></label>
+                            <input type="color" name="backdropColor" value="#2f6be0" aria-label="Backdrop colour" hidden>
+                        </div>
+                        <span data-when="backdrop">Shape</span>
+                        <div class="chips" data-when="backdrop">
+                            <label class="chip"><input type="radio" name="shape" value="square" checked><span>Square</span></label>
+                            <label class="chip"><input type="radio" name="shape" value="rounded"><span>Rounded</span></label>
+                            <label class="chip"><input type="radio" name="shape" value="circle"><span>Circle</span></label>
+                        </div>
+                        <label for="padding">Padding</label>
+                        <div class="range"><input id="padding" type="range" name="padding" min="0" max="25" step="1" value="0"><output id="padding-out" for="padding"></output></div>
+                    </fieldset>
+
+                    <fieldset class="rows">
+                        <legend>Download</legend>
+                        <span>Formats</span>
+                        <div class="chips even" style="--cols: 5">
+                            <label class="chip"><input type="checkbox" name="format" value="svg" checked><span>SVG</span></label>
+                            <label class="chip"><input type="checkbox" name="format" value="png" checked><span>PNG</span></label>
+                            <label class="chip"><input type="checkbox" name="format" value="webp"><span>WebP</span></label>
+                            <label class="chip"><input type="checkbox" name="format" value="gif"><span>GIF</span></label>
+                            <label class="chip"><input type="checkbox" name="format" value="ico"><span>ICO</span></label>
+                        </div>
+                        <span>Sizes</span>
+                        <div class="chips even" style="--cols: 4">
+                            <label class="chip"><input type="checkbox" name="size" value="32"><span>32</span></label>
+                            <label class="chip"><input type="checkbox" name="size" value="64"><span>64</span></label>
+                            <label class="chip"><input type="checkbox" name="size" value="128"><span>128</span></label>
+                            <label class="chip"><input type="checkbox" name="size" value="256" checked><span>256</span></label>
+                            <label class="chip"><input type="checkbox" name="size" value="512" checked><span>512</span></label>
+                            <label class="chip"><input type="checkbox" name="size" value="1024"><span>1024</span></label>
+                            <input class="text small" type="number" name="customSize" min="16" max="2048" step="1" inputmode="numeric" placeholder="Other" aria-label="Another size in pixels">
+                        </div>
+                    </fieldset>
+                </div>
+
+                <div class="download">
+                    <p id="hint" class="hint" hidden></p>
+                    <button type="button" id="download" class="primary"></button>
+                    <div class="sub">
+                        <button type="button" id="copy" class="link">Copy SVG</button>
+                        <button type="button" id="watch" class="link">Apple Watch images</button>
+                        <button type="button" id="watch-motion" class="link">Apple Watch motion</button>
+                        <button type="button" id="download-all" class="link"></button>
+                    </div>
+                    <details class="watch-guide">
+                        <summary>Install on Apple Watch</summary>
+                        <div class="watch-guide-content">
+                            <div>
+                                <p class="watch-guide-heading">Image face</p>
+                                <ol>
+                                    <li>Download <strong>Apple Watch images</strong>, unzip the archive, and save the PNG for your watch model to Photos on your iPhone.</li>
+                                    <li>Open the PNG in Photos.</li>
+                                    <li>Tap Share, then Create Watch Face.</li>
+                                    <li>Choose the Photos face, adjust the crop if offered, then tap Add.</li>
+                                </ol>
+                            </div>
+                            <div>
+                                <p class="watch-guide-heading">Motion face <span>Experimental</span></p>
+                                <ol>
+                                    <li>Download <strong>Apple Watch motion</strong>, unzip the archive, and move the MOV for your watch model to your iPhone.</li>
+                                    <li>Convert it to a Live Photo with a converter you trust. One free option is the Actions app's Make Live Photo from Video shortcut action.</li>
+                                    <li>Open the Live Photo in Photos.</li>
+                                    <li>Tap Share, then Create Watch Face. Choose the Photos face, then tap Add.</li>
+                                </ol>
+                                <p class="watch-guide-note">Motion plays when the face appears on supported watchOS versions; it does not loop continuously.</p>
+                            </div>
+                        </div>
+                    </details>
+                    <p id="status" class="sr" role="status"></p>
+                </div>
+            </aside>
+        </form>
+
+        <dialog id="library" aria-labelledby="library-title">
+            <div class="actions">
+                <h2 id="library-title">Favourites</h2>
+                <button type="button" id="close-library" class="tool" autofocus>Close</button>
+            </div>
+            <p>Saved in this browser only. Open a design to edit a copy.</p>
+            <div id="saved-grid"></div>
+            <div class="library-footer">
+                <p id="selection-info" role="status"></p>
+                <div class="actions">
+                    <button type="button" class="tool" id="compare">Compare selected</button>
+                    <button type="button" class="tool" id="remove">Remove selected</button>
+                    <button type="button" class="primary" id="download-saved">Download selected</button>
+                </div>
+            </div>
+        </dialog>
+
+        <section id="code" class="code" aria-labelledby="code-title">
+            <h2 id="code-title">Use in code</h2>
+            <p>The same name always returns the same robot, so it works as a default avatar.</p>
+            <div class="snippet">
+                <pre><code id="snippet"></code></pre>
+                <button type="button" id="copy-code" class="link">Copy</button>
+            </div>
+        </section>
+
+        <section id="faq" class="faq" aria-labelledby="faq-title">
+            <h2 id="faq-title">Questions</h2>
+            <dl>
+                <div>
+                    <dt>Are the mascots free for commercial use?</dt>
+                    <dd>Yes. All 60 mascots are MIT licensed, so you can use them in personal and commercial projects. No account is needed.</dd>
+                </div>
+                <div>
+                    <dt>Which formats and sizes can I download?</dt>
+                    <dd>SVG, PNG, WebP, GIF and ICO. Raster files can be any size from 16 to 2048 pixels, and several formats or sizes download together as a zip.</dd>
+                </div>
+                <div>
+                    <dt>Can I use a mascot as an Apple Watch face?</dt>
+                    <dd>Yes. Choose Apple Watch images below the download button to receive portrait PNGs matched to Apple Watch screen sizes. On your iPhone, open a PNG in Photos, tap Share, then Create Watch Face. Apple Watch motion creates experimental portrait videos that must first be converted to Live Photos.</dd>
+                </div>
+                <div>
+                    <dt>Can the mascots be animated?</dt>
+                    <dd>Yes. Turn on Blink, Bob or Look around and set the loop length. Motion is saved in the SVG and GIF downloads; PNG, WebP and ICO are still images.</dd>
+                </div>
+                <div>
+                    <dt>How does a name pick a robot?</dt>
+                    <dd>The name is hashed and mapped to one of the 32 robots and robot animals, so the same name always returns the same robot. Tiger, Parrot, special bots, people and squishy toys are available in the gallery and Random.</dd>
+                </div>
+                <div>
+                    <dt>Are my files uploaded anywhere?</dt>
+                    <dd>No. Every file is generated in your browser and nothing is sent to a server.</dd>
+                </div>
+                <div>
+                    <dt>How do I use the mascots in code?</dt>
+                    <dd>Install the package with npm install github:QAInsights/robo-mascots, then call robotSvg(name, { size }) to get SVG markup for the mascot that belongs to that name.</dd>
+                </div>
+            </dl>
+        </section>
+    </main>
+
+    <footer class="site">
+        <a href="https://github.com/QAInsights/robo-mascots/blob/main/LICENSE">MIT licence</a>
+        <a href="https://github.com/QAInsights/robo-mascots">Source on GitHub</a>
+    </footer>
+
+    <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+{
+    "name": "Rob the Bots",
+    "short_name": "Rob the Bots",
+    "description": "60 free mascots, including special bots, jelly bots and stitched plush toys. Change the colour, eyes and motion, then download as SVG, PNG, WebP, GIF or ICO.",
+    "id": "/",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#111214",
+    "theme_color": "#111214",
+    "lang": "en",
+    "categories": ["design", "graphics", "developer tools"],
+    "icons": [
+        { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+        { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+        { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+        { "src": "/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    ]
+}
